@@ -1,5 +1,5 @@
 {
-  "name": "yxbj-mcp",
+  "name": "@iflow-mcp/yxbj-mcp",
   "type": "module",
   "version": "1.0.1",
   "main": "./build/index.js",
